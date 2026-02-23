@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-navy: #0B1F3A;
+  
+  /* Override default colors with hex to avoid oklch/oklab in PDF generation */
+  --color-zinc-900: #18181b;
+  --color-zinc-700: #3f3f46;
+  --color-zinc-400: #a1a1aa;
+  --color-amber-500: #f59e0b;
+  --color-amber-400: #fbbf24;
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-500: #64748b;
+  --color-blue-600: #2563eb;
+  --color-indigo-600: #4f46e5;
+}
